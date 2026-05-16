@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+publish/
+TestResults/
+
+# IDE and user-local files
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# App-local diagnostics and captures
+screenshots/
+
+# OS noise
+Thumbs.db
+Desktop.ini
